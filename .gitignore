@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# LogHawk output / data
+*.db
+loghawk-report/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# graphify (per user rule: not committed unless asked)
+graphify-out/
